@@ -1,0 +1,27 @@
+# Created at 2026-03-05T16:36:03.594
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream 'Downloading Chromium 131.0.6778.33 (playwright build v1148)[2m from https://playwright.azureedge.net/builds/chromium/1148/chromium-win64.zip[22m'.
+
+# Created at 2026-03-05T16:36:03.951
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream 'Downloading Chromium 131.0.6778.33 (playwright build v1148)[2m from https://playwright-akamai.azureedge.net/builds/chromium/1148/chromium-win64.zip[22m'.
+
+# Created at 2026-03-05T16:36:04.317
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream 'Downloading Chromium 131.0.6778.33 (playwright build v1148)[2m from https://playwright-verizon.azureedge.net/builds/chromium/1148/chromium-win64.zip[22m'.
+
+# Created at 2026-03-05T16:36:04.319
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream 'Failed to install browsers'.
+
+# Created at 2026-03-05T16:36:04.323
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream 'Error: Failed to download Chromium 131.0.6778.33 (playwright build v1148), caused by'.
+
+# Created at 2026-03-05T16:36:04.326
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream 'Error: Download failure, code=1'.
+
+# Created at 2026-03-05T16:36:04.328
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '    at ChildProcess.<anonymous> (C:\Users\PRIYAN~1.BUG\AppData\Local\Temp\playwright-java-5116463170431765382\package\lib\server\registry\browserFetcher.js:91:16)'.
+
+# Created at 2026-03-05T16:36:04.330
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '    at ChildProcess.emit (node:events:518:28)'.
+
+# Created at 2026-03-05T16:36:04.339
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '    at ChildProcess._handle.onexit (node:internal/child_process:293:12)'.
+

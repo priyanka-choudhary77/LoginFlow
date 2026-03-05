@@ -1,0 +1,117 @@
+# Created at 2026-03-05T16:40:45.354
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream 'Downloading Firefox 132.0 (playwright build v1466)[2m from https://playwright.azureedge.net/builds/firefox/1466/firefox-win64.zip[22m'.
+
+# Created at 2026-03-05T16:40:48.712
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '|                                                                                |   0% of 85.8 MiB'.
+
+# Created at 2026-03-05T16:40:50.945
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '|■■■■■■■■                                                                        |  10% of 85.8 MiB'.
+
+# Created at 2026-03-05T16:40:51.795
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '|■■■■■■■■■■■■■■■■                                                                |  20% of 85.8 MiB'.
+
+# Created at 2026-03-05T16:40:52.474
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '|■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 85.8 MiB'.
+
+# Created at 2026-03-05T16:40:53.514
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 85.8 MiB'.
+
+# Created at 2026-03-05T16:40:53.988
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 85.8 MiB'.
+
+# Created at 2026-03-05T16:40:54.448
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 85.8 MiB'.
+
+# Created at 2026-03-05T16:40:54.827
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 85.8 MiB'.
+
+# Created at 2026-03-05T16:40:55.430
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 85.8 MiB'.
+
+# Created at 2026-03-05T16:40:55.959
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 85.8 MiB'.
+
+# Created at 2026-03-05T16:41:03.181
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 85.8 MiB'.
+
+# Created at 2026-03-05T16:41:03.197
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream 'Firefox 132.0 (playwright build v1466) downloaded to C:\Users\priyanka.bugalia\AppData\Local\ms-playwright\firefox-1466'.
+
+# Created at 2026-03-05T16:41:03.942
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream 'Downloading Webkit 18.2 (playwright build v2104)[2m from https://playwright.azureedge.net/builds/webkit/2104/webkit-win64.zip[22m'.
+
+# Created at 2026-03-05T16:41:06.268
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '|                                                                                |   0% of 52.7 MiB'.
+
+# Created at 2026-03-05T16:41:10.574
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '|■■■■■■■■                                                                        |  10% of 52.7 MiB'.
+
+# Created at 2026-03-05T16:41:11.777
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '|■■■■■■■■■■■■■■■■                                                                |  20% of 52.7 MiB'.
+
+# Created at 2026-03-05T16:41:12.582
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '|■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 52.7 MiB'.
+
+# Created at 2026-03-05T16:41:13.093
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 52.7 MiB'.
+
+# Created at 2026-03-05T16:41:13.526
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 52.7 MiB'.
+
+# Created at 2026-03-05T16:41:13.883
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 52.7 MiB'.
+
+# Created at 2026-03-05T16:41:14.261
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 52.7 MiB'.
+
+# Created at 2026-03-05T16:41:14.595
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 52.7 MiB'.
+
+# Created at 2026-03-05T16:41:14.893
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 52.7 MiB'.
+
+# Created at 2026-03-05T16:41:24.110
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 52.7 MiB'.
+
+# Created at 2026-03-05T16:41:24.110
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream 'Webkit 18.2 (playwright build v2104) downloaded to C:\Users\priyanka.bugalia\AppData\Local\ms-playwright\webkit-2104'.
+
+# Created at 2026-03-05T16:41:25.163
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream 'Downloading FFMPEG playwright build v1010[2m from https://playwright.azureedge.net/builds/ffmpeg/1010/ffmpeg-win64.zip[22m'.
+
+# Created at 2026-03-05T16:41:25.527
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '|                                                                                |   1% of 1.3 MiB'.
+
+# Created at 2026-03-05T16:41:25.622
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '|■■■■■■■■                                                                        |  10% of 1.3 MiB'.
+
+# Created at 2026-03-05T16:41:25.655
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '|■■■■■■■■■■■■■■■■                                                                |  20% of 1.3 MiB'.
+
+# Created at 2026-03-05T16:41:25.736
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '|■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 1.3 MiB'.
+
+# Created at 2026-03-05T16:41:25.769
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 1.3 MiB'.
+
+# Created at 2026-03-05T16:41:25.785
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  51% of 1.3 MiB'.
+
+# Created at 2026-03-05T16:41:25.801
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 1.3 MiB'.
+
+# Created at 2026-03-05T16:41:25.849
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 1.3 MiB'.
+
+# Created at 2026-03-05T16:41:25.849
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 1.3 MiB'.
+
+# Created at 2026-03-05T16:41:25.849
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 1.3 MiB'.
+
+# Created at 2026-03-05T16:41:25.960
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream '|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 1.3 MiB'.
+
+# Created at 2026-03-05T16:41:30.499
+Corrupted channel by directly writing to native stream in forked JVM 1. Stream 'FFMPEG playwright build v1010 downloaded to C:\Users\priyanka.bugalia\AppData\Local\ms-playwright\ffmpeg-1010'.
+
