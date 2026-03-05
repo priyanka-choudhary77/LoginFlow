@@ -27,7 +27,6 @@ public class LoginTest extends BaseTest {
     public void verifyLoginFunctionality(String desc, String email, String pass,
                                          boolean isSuccess, String errorMsg) {
 
-        // Initialize Page Object
         lp = new loginPage(getPage());
 
         // Navigate
@@ -53,4 +52,5 @@ public class LoginTest extends BaseTest {
             );
         }
     }
+
 }
